@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Explora360 - Agencia de Viajes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/estilos/css/bootstrap.min.css">
+  <style>
+    .fondo-hero {
+      background: linear-gradient(to right, #0d6efd, #6610f2);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .fondo-servicio1 { background-color: #AED6F1; padding: 20px; text-align: center; }
+    .fondo-servicio2 { background-color: #A9DFBF; padding: 20px; text-align: center; }
+    .fondo-servicio3 { background-color: #F9E79F; padding: 20px; text-align: center; }
+    .fondo-destino1 { background-color: #FADBD8; padding: 20px; text-align: center; }
+    .fondo-destino2 { background-color: #D6EAF8; padding: 20px; text-align: center; }
+    .fondo-destino3 { background-color: #FCF3CF; padding: 20px; text-align: center; }
+    .fondo-testimonio { background-color: #EAECEE; padding: 20px; text-align: center; }
+    .fondo-footer { background-color: #212529; color: white; padding: 40px 20px; }
+    .footer-link a { color: #adb5bd; text-decoration: none; }
+    .footer-link a:hover { color: white; }
+    .ciudad {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.ciudad.activa {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+.fondo-footer {
+  background-image: url('img/footer.jpg'); /* Aquí va la ruta */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 40px 20px;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="row mt-4">
+  <div class="col-12 position-relative">
+    <img src="/es-seguro-viajar-a-colombia-3.jpg" class="img-fluid w-100" style="height: 400px; object-fit: cover;">
+    <div class="position-absolute top-50 start-50 translate-middle text-center text-white" style="background-color: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px;">
+      <h1 class="fw-bold text-uppercase" style="color: white;">Explora360</h1>
+          <p style="color: white;">en los destinos más increíbles de Colombia.</p>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-4">
+  <div class="col-md-4 text-center p-3">
+    <h4>Experiencias Únicas</h4>
+    <p>Viajes diseñados para conectar con la cultura, naturaleza y aventura.</p>
+  </div>
+  <div class="col-md-4 text-center p-3">
+    <h4>Guías Certificados</h4>
+    <p>Expertos locales que te acompañarán en cada paso del recorrido.</p>
+  </div>
+  <div class="col-md-4 text-center p-3">
+    <h4>Viaje Seguro</h4>
+    <p>Protocolos actualizados y asistencia personalizada para tu tranquilidad.</p>
+  </div>
+</div>
+
+    <div class="row mt-5">
+      <div class="col-12 text-center">
+        <h2 class="fw-bold text-uppercase mb-4" style="color: #F39C12;">Destinos Imperdibles</h2>
+      </div>
+    </div>
+
+<div class="row mt-4">
+  <div class="col-md-4">
+    <div class="ciudad" onclick="this.classList.toggle('activa')">
+      <div class="position-relative mb-4">
+        <img src="/img-cartagena.jpg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+        <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+          <h5>Cartagena</h5>
+          <p class="mb-1">Ciudad amurallada con historia y playas increíbles.</p>
+          <a href="#" class="btn btn-light btn-sm">Explorar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4 position-relative mb-4">
+    <img src="/imagen de medellin.jpeg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+    <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+      <h5>Medellin</h5>
+      <p class="mb-1">Innovación, cultura urbana y clima primaveral todo el año.</p>
+      <a href="#" class="btn btn-light btn-sm">Explorar</a>
+    </div>
+  </div>
+  
+
+  <div class="col-md-4 position-relative mb-4">
+    <img src="/img-amazonas.jpeg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+    <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+      <h5>Amazonas</h5>
+      <p class="mb-1">Sumérgete en la selva tropical más biodiversa del planeta.</p>
+      <a href="#" class="btn btn-light btn-sm">Explorar</a>
+    </div>
+  </div>
+
+
+
+  <div class="col-md-4 position-relative mb-4">
+    <img src="/img-san andres.jpeg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+    <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+      <h5>San Andrés</h5>
+      <p class="mb-1">Playas de agua cristalina y cultura isleña caribeña.</p>
+      <a href="#" class="btn btn-light btn-sm">Explorar</a>
+    </div>
+  </div>
+
+  <div class="col-md-4 position-relative mb-4">
+    <img src="/img-villadeleyva.jpg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+    <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+      <h5>Villa de Leyva</h5>
+      <p class="mb-1">Arquitectura colonial y paisajes montañosos encantadores.</p>
+      <a href="#" class="btn btn-light btn-sm">Explorar</a>
+    </div>
+  </div>
+
+  <div class="col-md-4 position-relative mb-4">
+    <img src="/img-santamarta.jpeg" class="img-fluid w-100" style="height: 250px; object-fit: cover;">
+    <div class="position-absolute bottom-0 start-0 text-white p-3" style="background-color: rgba(0,0,0,0.6); width: 100%;">
+      <h5>Santa Marta</h5>
+      <p class="mb-1">Montaña, mar y cultura ancestral en un solo destino.</p>
+      <a href="#" class="btn btn-light btn-sm">Explorar</a>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-5">
+  <div class="col-12 text-center">
+    <h2 class="fw-bold text-uppercase mb-4" style="color: #28B463;">Lo Que Dicen Nuestros Viajeros</h2>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Carlos Mejía</h5>
+      <p>"La atención fue excelente y el viaje a Medellín superó mis expectativas."</p>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Valentina Ríos</h5>
+      <p>"Amazonas fue mágico. Gracias por hacerlo tan seguro y especial."</p>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Laura Gómez</h5>
+      <p>"Cartagena me enamoró. Historia, mar y cultura en un solo lugar."</p>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Andrés Ruiz</h5>
+      <p>"Villa de Leyva es un tesoro escondido. Todo fue organizado con detalle."</p>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Natalia Torres</h5>
+      <p>"San Andrés fue un sueño. El color del mar y la calidez de la gente me encantaron."</p>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-4">
+    <div class="p-3 rounded shadow-sm bg-light text-center">
+      <h5 class="fw-bold">Julián Herrera</h5>
+      <p>"Santa Marta tiene de todo: montaña, playa y cultura. ¡Volveré sin duda!"</p>
+    </div>
+  </div>
+</div>
+
+   <div class="row mt-5 fondo-footer">
+  <div class="col-md-4">
+    <h5>Explora360</h5>
+    <p>Menos de 1 año creando experiencias inolvidables en Colombia.</p>
+  </div>
+  <div class="col-md-4">
+    <h5>Enlaces</h5>
+    <ul class="list-unstyled">
+      <li><a href="#">Inicio</a></li>     
+      <li><a href="#">Promociones</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </div>
+  <div class="col-md-4">
+    <h5>Contáctanos</h5>
+    <p>Popayan, Colombia</p>
+    <p>Tel:+57 310 354 2803</p>
+    <p>Email: cr9009732@gmail.com</p>
+  </div>
+</div>
+  </div>
+
+  <script src="/estilos/js/bootstrap.min.js"></script>
+</body>
+</html>
